@@ -1,0 +1,22 @@
+=== Mini OS Task Manager - Phase 2 (Controller PID: 1069) ===
+[Producer Process PID: 1070 | PPID: 1069] Sending 4 tasks via IPC pipe...
+Fri Dec 11 22:45:59 EET 2026
+Linux
+sandbox
+[Controller PID: 1069] Received 4 tasks from pipe into Shared Queue.
+
+[Worker Thread 1] Picked Task 1 (ls)
+[Worker Thread 2] Picked Task 2 (date)
+[Worker Thread 2] Finished Task 2 | Child PID: 1074 | Exit Status: 0
+[Worker Thread 2] Picked Task 3 (whoami)
+[Worker Thread 1] Finished Task 1 | Child PID: 1073 | Exit Status: 0
+[Worker Thread 1] Picked Task 4 (uname)
+[Worker Thread 2] Finished Task 3 | Child PID: 1075 | Exit Status: 0
+[Worker Thread 1] Finished Task 4 | Child PID: 1076 | Exit Status: 0
+
+Task ID  Command      Worker     Child PID  Exit Status 
+--------------------------------------------------------
+1        ls           Thread 1   1073       0           
+2        date         Thread 2   1074       0           
+3        whoami       Thread 2   1075       0           
+4        uname        Thread 1   1076       0           
