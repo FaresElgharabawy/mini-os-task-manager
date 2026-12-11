@@ -1,0 +1,5 @@
+ls -l /etc/hostname
+date
+whoami
+sleep 1
+run
