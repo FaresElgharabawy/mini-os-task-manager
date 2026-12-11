@@ -1,0 +1,23 @@
+=== Mini OS Task Manager - Phase 3 (Controller PID: 1079) ===
+[Producer Process PID: 1080 | PPID: 1079] Sending 4 tasks via IPC pipe...
+[Controller PID: 1079] Received 4 tasks from pipe into Shared Queue.
+
+[Scheduler] Order after SJF: 4 2 1 3 
+
+[Scheduler] Running Task 4 (report) | burst 1 | frames 0-0 | clock 0
+[Memory] Task 4 finished, freed 1 pages | clock 1
+[Scheduler] Running Task 2 (sort) | burst 2 | frames 0-1 | clock 1
+[Memory] Task 2 finished, freed 2 pages | clock 3
+[Scheduler] Running Task 1 (compile) | burst 4 | frames 0-2 | clock 3
+[Memory] Task 1 finished, freed 3 pages | clock 7
+[Scheduler] Running Task 3 (scan) | burst 5 | frames 0-3 | clock 7
+[Memory] Task 3 finished, freed 4 pages | clock 12
+
+Task ID  Name         Burst    Pages    Start    Waiting    Turnaround  
+------------------------------------------------------------------
+4        report       1        1        0        0          1           
+2        sort         2        2        1        1          3           
+1        compile      4        3        3        3          7           
+3        scan         5        4        7        7          12          
+
+[Report] phase3_report.txt written.
