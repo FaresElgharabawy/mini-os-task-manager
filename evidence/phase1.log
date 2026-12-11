@@ -1,0 +1,48 @@
+=====================================
+        Mini OS Task Manager
+               Phase 1
+=====================================
+[Controller] Parent PID: 1062
+[Controller] Parent PPID: 1054
+
+Enter at least two Linux commands (e.g., ls -l, date, whoami, pwd).
+Type 'run' when finished:
+
+Task 1 > Task 2 > Task 3 > Task 4 > Task 5 > 
+[Controller] Submitted 4 tasks. Creating child processes...
+[Child] Task ID: 1 | PID: 1063 | PPID: 1062
+[Child] Executing: ls -l /etc/hostname
+[Controller] Created child for Task 1: PID = 1063
+[Child] Task ID: 2 | PID: 1064 | PPID: 1062
+[Child] Executing: date
+[Controller] Created child for Task 1: PID = 1063
+[Controller] Created child for Task 2: PID = 1064
+[Child] Task ID: 3 | PID: 1065 | PPID: 1062
+[Child] Executing: whoami
+[Controller] Created child for Task 1: PID = 1063
+[Controller] Created child for Task 2: PID = 1064
+[Controller] Created child for Task 3: PID = 1065
+[Child] Task ID: 4 | PID: 1066 | PPID: 1062
+[Child] Executing: sleep 1
+Fri Dec 11 22:45:58 EET 2026
+sandbox
+-rw-r--r-- 1 root root 22 Feb 17  2026 /etc/hostname
+[Controller] Created child for Task 1: PID = 1063
+[Controller] Created child for Task 2: PID = 1064
+[Controller] Created child for Task 3: PID = 1065
+[Controller] Created child for Task 4: PID = 1066
+[Controller] Reaped child PID 1063 for Task 1
+[Controller] Reaped child PID 1064 for Task 2
+[Controller] Reaped child PID 1065 for Task 3
+[Controller] Reaped child PID 1066 for Task 4
+
+========== Execution Summary ==========
+Task     Child PID    Exit Status    Result         
+--------------------------------------------------
+1        1063         0              Success        
+2        1064         0              Success        
+3        1065         0              Success        
+4        1066         0              Success        
+
+[Controller] All created child processes have been handled.
+[Controller] Parent PID: 1062 | Parent PPID: 1054
