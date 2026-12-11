@@ -1,0 +1,7 @@
+phase1_processes
+phase2_ipc_threads
+phase3_scheduling_memory_storage
+phase4_integration
+*.o
+final_report.txt
+history.txt
