@@ -8,7 +8,7 @@ Four phases of one project, each a standalone C file. Every file compiles and ru
 ## The four phases
 
 | Phase | File | Focus |
-|---|---|---|---|---|
+|---|---|---|
 | 1 | `phases/phase1_processes.c` | Processes and system calls |
 | 2 | `phases/phase2_ipc_threads.c` | IPC, threads and synchronization |
 | 3 | `phases/phase3_scheduling_memory_storage.c` | Scheduling, memory and storage |
