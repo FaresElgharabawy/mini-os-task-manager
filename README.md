@@ -1,23 +1,18 @@
 # Mini OS Task Manager
 
-CSE233 Operating Systems, Fall 2026-2027, Galala University. Group 01, Category 2 (Mini OS Task Manager).
+Operating System, Galala University. (Mini OS Task Manager).
 
-| | |
-|---|---|
-| Team leader | Fares Hisham, 224121681 |
-| Members | Abdelrahman Mohamed 224123369, Ahmed Hany 224111844, Esraa Mohamed 224118590, Yara Amr 224102405 |
-| Language | C (POSIX), Linux |
 
 Four phases of one project, each a standalone C file. Every file compiles and runs on its own.
 
 ## The four phases
 
-| Phase | File | Focus | Lines | Marks |
+| Phase | File | Focus |
 |---|---|---|---|---|
-| 1 | `phases/phase1_processes.c` | Processes and system calls | 125 | 6 |
-| 2 | `phases/phase2_ipc_threads.c` | IPC, threads and synchronization | 147 | 7 |
-| 3 | `phases/phase3_scheduling_memory_storage.c` | Scheduling, memory and storage | 167 | 7 |
-| 4 | `phases/phase4_integration.c` | Integration: the whole pipeline | 214 | 10 |
+| 1 | `phases/phase1_processes.c` | Processes and system calls |
+| 2 | `phases/phase2_ipc_threads.c` | IPC, threads and synchronization |
+| 3 | `phases/phase3_scheduling_memory_storage.c` | Scheduling, memory and storage |
+| 4 | `phases/phase4_integration.c` | Integration: the whole pipeline |
 
 ## Build and run
 
